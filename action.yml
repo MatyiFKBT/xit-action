@@ -1,19 +1,19 @@
-name: 'XIT to project action'
-description: 'Action to sync your xit file with your Github Project'
+name: "XIT to project action"
+description: "Action to sync your xit file with your Github Project"
 inputs:
   token:
-    description: 'The token to use to access the Github API'
+    description: "The token to use to access the Github API"
     required: true
   user:
-    description: 'The user whose repo you want to sync. Defaults to the current user'
+    description: "The user whose repo you want to sync. Defaults to the current user"
     required: false
   repo:
-    description: 'The repo to run on. Defaults to the current repo'
+    description: "The repo to run on. Defaults to the current repo"
     required: false
   path:
-    description: 'The path to the .xit file. '
+    description: "The path to the .xit file. "
     required: true
-    default: 'todos.xit'
+    default: "todos.xit"
 runs:
-  using: 'node24'
-  main: 'dist/index.js'
+  using: "node24"
+  main: "dist/index.js"
