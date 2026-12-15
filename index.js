@@ -1,5 +1,5 @@
-const core = require('@actions/core');
-const github = require('@actions/github');
+import * as core from '@actions/core';
+import * as github from '@actions/github';
 
 const main = async () => {
 	try {
@@ -77,7 +77,7 @@ const main = async () => {
 		const allCards = [...toDoCards.data, ...inProgressCards.data, ...doneCards.data];
 		
 		await Promise.all(allCards.map(card => {
-			octokit.rest.projects.deleteCard({
+			return octokit.rest.projects.deleteCard({
 				card_id: card.id
 			})
 		}))

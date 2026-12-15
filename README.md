@@ -1,7 +1,7 @@
 
 # xit-action
 
-Github Action to sync your [xit](jotaen/xit) file with your repo's project.
+Github Action to sync your [xit](https://github.com/jotaen/xit) file with your repo's project.
 
 ## Prerequisites
 
